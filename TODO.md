@@ -11,3 +11,4 @@ TypeError: target is undefined
 ```
 id = target.getAttribute('data-proposal')
 ```
+ * Why the icons on admin interface in the Tags section aren't showing?
