@@ -27,6 +27,6 @@ Steps of instalation on Ubuntu 10.04 LTS.
  * If you want your application on port 80, but running node in an user without root privileges, just configure in config/development.json `privatePort: 80` and `privatePort: 8000`. You can use nginx or apache like a proxy or just redirect the port 80 to 8000:
 
 ```
-iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080                                                                                                   
+iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080
 ```
   
