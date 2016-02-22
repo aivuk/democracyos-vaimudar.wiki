@@ -14,7 +14,6 @@ Steps of instalation on Ubuntu 10.04 LTS.
    code: 'ENOENT',
    path: '/home/walrus/democracyos/lib/config/client.js' }
 ```
- * Load fixtures https://github.com/DemocracyOS/app/wiki/Load-fixtures
  * Create a Mandrill account and configured the API key in config/development.json
  * Create an account, validate the email and put the email on the staff configuration in config/development.json:
 
