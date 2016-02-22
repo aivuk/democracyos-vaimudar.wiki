@@ -5,7 +5,7 @@ Steps of instalation on Ubuntu 10.04 LTS.
  * Install mongodb package from apt
  * Install node-legacy
  * Install npm
- * Follow steps in https://github.com/DemocracyOS/app/wiki/Installation 
+ * Follow steps in http://docs.democracyos.org/install.html 
    There was an error when will execute the command of step 4:
 
 ``` 
